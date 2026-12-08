@@ -1,0 +1,38 @@
+# Página inicial: https://uemerson-pinheiro.github.io/
+# Para incluir um produto: acrescente um item em "portfolios" e uma capa em assets/capas/ (PNG ou JPG, 16:10).
+
+marca: "UP"
+nome: "UP — Tecnologia e Gestão em Saúde"
+titulo: "Tecnologia e gestão para a saúde pública municipal"
+texto: >-
+  Serviços e sistemas para secretarias municipais de saúde: monitoramento de indicadores,
+  suporte, treinamento e sistemas próprios que conversam com o e-SUS APS e ficam instalados
+  no servidor do município. Escolha um portfólio para conhecer em detalhes.
+
+portfolios:
+  - categoria: "Serviços"
+    titulo: "UP Gestão em Saúde"
+    texto: >-
+      Monitoramento dos indicadores do Componente de Qualidade da Atenção Primária
+      (Portaria GM/MS nº 3.493/2024), implantação e gestão de servidores, treinamentos,
+      auditoria, disparo de mensagens, suporte remoto e telemedicina.
+    temas: ["Indicadores APS", "e-SUS PEC", "Treinamentos", "Telemedicina"]
+    capa: up-gestao.png
+    link: "https://uemerson-pinheiro.github.io/portfolio-up-gestao/"
+
+  - categoria: "Sistema"
+    titulo: "Gestão de Frotas — Transporte Eletivo"
+    texto: >-
+      Agendamento, roteirização e controle das viagens de pacientes para tratamento fora
+      do município, com busca no e-SUS, confirmação de presença pelo motorista no celular
+      e relatórios de ocupação da frota.
+    temas: ["Transporte de pacientes", "Integração e-SUS", "Uso no celular", "LGPD"]
+    capa: ambulancias.png
+    link: "https://uemerson-pinheiro.github.io/portfolio-up-tecnologias/"
+    pdf: "https://uemerson-pinheiro.github.io/portfolio-up-tecnologias/portfolio-up-tecnologias.pdf"
+
+contatos:
+  whatsapp_texto: "(67) 9 9242-2351"
+  whatsapp_numero: "5567992422351"
+  email: "uppinheiro@gmail.com"
+  linkedin: "https://www.linkedin.com/in/uemerson-pinheiro-42b67784/"

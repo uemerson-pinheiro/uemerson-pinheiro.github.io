@@ -1,0 +1,3 @@
+*.local.txt
+*.local.md
+__pycache__/

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ c.nome }} — Portfólios</title>
+<meta name="description" content="{{ c.titulo }}">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="largura topo-linha">
+    <span class="marca"><span class="marca-simbolo" aria-hidden="true">{{ c.marca }}</span><span class="marca-nome">{{ c.nome }}</span></span>
+    <a class="botao botao-pequeno" href="#contato">Fale conosco</a>
+  </div>
+</header>
+
+<main>
+  <section class="abertura">
+    <div class="largura">
+      <p class="sobretitulo">Portfólios</p>
+      <h1>{{ c.titulo }}</h1>
+      <p class="abertura-texto">{{ c.texto }}</p>
+    </div>
+  </section>
+
+  <section class="largura vitrine" aria-label="Portfólios">
+    {% for p in c.portfolios %}
+    <article class="produto">
+      <a class="produto-capa" href="{{ p.link }}" tabindex="-1" aria-hidden="true">
+        <img src="capas/{{ p.capa_webp }}" width="{{ p.capa_l }}" height="{{ p.capa_a }}" alt="" loading="lazy">
+      </a>
+      <div class="produto-corpo">
+        <p class="produto-categoria">{{ p.categoria }}</p>
+        <h2><a href="{{ p.link }}">{{ p.titulo }}</a></h2>
+        <p>{{ p.texto }}</p>
+        <ul class="temas">{% for t in p.temas %}<li>{{ t }}</li>{% endfor %}</ul>
+        <div class="produto-acoes">
+          <a class="botao" href="{{ p.link }}">Ver portfólio →</a>
+          {% if p.pdf %}<a class="botao botao-contorno" href="{{ p.pdf }}">PDF</a>{% endif %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="largura contato-grade">
+      <div>
+        <h2>Solicite uma proposta</h2>
+        <p>Conte o que a sua secretaria precisa. Apresentamos as soluções em uma demonstração ao vivo e enviamos uma proposta de acordo com o porte do município.</p>
+      </div>
+      <ul class="contato-lista">
+        <li><span>WhatsApp / telefone</span><a href="https://wa.me/{{ c.contatos.whatsapp_numero }}">{{ c.contatos.whatsapp_texto }}</a></li>
+        <li><span>E-mail</span><a href="mailto:{{ c.contatos.email }}">{{ c.contatos.email }}</a></li>
+        <li><span>LinkedIn</span><a href="{{ c.contatos.linkedin }}">{{ c.contatos.linkedin | replace('https://www.', '') | trim('/') }}</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><div class="largura"><p>{{ c.nome }}</p></div></footer>
+</body>
+</html>
