@@ -31,6 +31,17 @@ portfolios:
     link: "https://uemerson-pinheiro.github.io/portfolio-up-tecnologias/"
     pdf: "https://uemerson-pinheiro.github.io/portfolio-up-tecnologias/portfolio-up-tecnologias.pdf"
 
+  - categoria: "Sistema"
+    titulo: "e-LIS — Sistema de Informação Laboratorial"
+    texto: >-
+      Do pedido de exame na unidade ao laudo pronto: cidadão buscado no e-SUS, etiqueta com
+      código de barras por amostra, liberação por profissional habilitado e laudo guardado
+      com todas as versões, seguindo a RDC Anvisa nº 978/2025.
+    temas: ["Laboratório", "Integração e-SUS", "RDC 978/2025", "LGPD"]
+    capa: elis.png
+    link: "https://uemerson-pinheiro.github.io/portfolio-up-elis/"
+    pdf: "https://uemerson-pinheiro.github.io/portfolio-up-elis/portfolio-up-elis.pdf"
+
 contatos:
   whatsapp_texto: "(67) 9 9242-2351"
   whatsapp_numero: "5567992422351"
